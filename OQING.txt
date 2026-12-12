@@ -1,0 +1,17 @@
+SAYTNI QANDAY OCHISH KERAK
+1. ZIP faylni oching (arxivdan chiqaring).
+2. index.html ustiga ikki marta bosing. Sayt brauzerda ochiladi.
+
+FAYLLAR
+index.html - saytning skeleti (uy devorlari kabi)
+style.css  - bezagi (bo'yoq va mebel kabi)
+script.js  - harakati (chiroqni yoqadigan tugma kabi)
+
+ASOSIY 3D SO'ZLAR
+perspective: chuqurlik beradi. Yaqin narsa katta ko'rinadi.
+transform-style: preserve-3d: ichidagi qismlar ham 3D bo'lib qoladi.
+rotateY / rotateX: narsani eshik yoki qopqoq kabi buradi.
+translateZ: narsani o'zingiz tomonga yaqinlashtiradi.
+
+KICHIK MASHQ
+style.css ichida --size:130px ni 180px qiling. Kub nima bo'ldi?
